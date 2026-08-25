@@ -1,0 +1,50 @@
+{
+  "results": {
+    "Logistic Regression": {
+      "cv_accuracy_mean": 0.6487,
+      "cv_accuracy_std": 0.0294,
+      "test_accuracy": 0.68,
+      "test_precision": 0.6915,
+      "test_recall": 0.65,
+      "test_f1": 0.6701,
+      "test_roc_auc": 0.7539
+    },
+    "Random Forest": {
+      "cv_accuracy_mean": 0.66,
+      "cv_accuracy_std": 0.0246,
+      "test_accuracy": 0.615,
+      "test_precision": 0.6162,
+      "test_recall": 0.61,
+      "test_f1": 0.6131,
+      "test_roc_auc": 0.6923
+    },
+    "Gradient Boosting": {
+      "cv_accuracy_mean": 0.6488,
+      "cv_accuracy_std": 0.0228,
+      "test_accuracy": 0.625,
+      "test_precision": 0.6344,
+      "test_recall": 0.59,
+      "test_f1": 0.6114,
+      "test_roc_auc": 0.6929
+    },
+    "SVM (RBF)": {
+      "cv_accuracy_mean": 0.6525,
+      "cv_accuracy_std": 0.0337,
+      "test_accuracy": 0.65,
+      "test_precision": 0.6667,
+      "test_recall": 0.6,
+      "test_f1": 0.6316,
+      "test_roc_auc": 0.7187
+    },
+    "K-Nearest Neighbors": {
+      "cv_accuracy_mean": 0.6112,
+      "cv_accuracy_std": 0.0199,
+      "test_accuracy": 0.635,
+      "test_precision": 0.6484,
+      "test_recall": 0.59,
+      "test_f1": 0.6178,
+      "test_roc_auc": 0.6924
+    }
+  },
+  "best_model": "Logistic Regression"
+}

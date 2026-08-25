@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Trained model artifacts are large/regenerable — don't commit them.
+# Anyone cloning the repo can regenerate with `python train_model.py`.
+model/*.joblib
+
+# NOTE: results/*.png and results/metrics.md are intentionally NOT ignored —
+# committing them lets people browse your results on GitHub without running
+# any code, which matters for a portfolio repo.
+
+# OS / editor
+.DS_Store
+.vscode/

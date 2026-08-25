@@ -1,0 +1,1 @@
+WARNING: data/heart.csv was not found, so a SYNTHETIC dataset (1000 rows) with realistic clinical correlations was generated and saved to data/heart.csv for demo purposes. For a real portfolio project, replace this file with the actual UCI Heart Disease dataset (see prepare_data.py docstring).
